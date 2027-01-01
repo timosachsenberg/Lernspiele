@@ -10,7 +10,7 @@ Kleine Lernspiele für Grundschule und Unterstufe. Sie laufen im Browser, ohne A
 |---|---|---|---|
 | [Ohne Bremse](spiele/ohne-bremse/) | 3 | Mathe | Kopfrechnen im Zahlenraum bis 100 (Plus und Minus, Einmaleins, Geteilt) und bis 1000 (Plus und Minus, Ergänzen, Mal und Geteilt mit Zehnern, Verdoppeln und Halbieren, Runden). Der Zug hat keine Bremse; wer richtig rechnet, stellt die Weiche auf den richtigen Tunnel. Bei der falschen Weiche gibt es einen von zwölf Unfällen, vom Heuhaufen bis zum UFO. |
 | [Vokabel-Jagd](spiele/vokabel-jagd/) | 5 | Englisch | Englisch-Vokabeln (Gymnasium, 1. Lernjahr) mit Karteikarten, Quiz, Hören, Sprechen (Aussprache-Check per Mikrofon), Paare finden, Buchstabieren und Wortliste. Sterne und Tier-Sticker als Belohnung; der Fortschritt bleibt im Browser des Geräts gespeichert. |
-| [Just Add Water!](https://timosachsenberg.github.io/click-o-mat/?game=english) | 5 | Englisch | Point-and-Click-Abenteuer in einfachem Englisch (Gymnasium, 1. Lernjahr), fünf Kapitel, mit deutscher Übersetzung auf Knopfdruck. Kit und ein winziger Elefant, der kein Wasser mehr abbekommen darf. Liegt im Repo [click-o-mat](https://github.com/timosachsenberg/click-o-mat). |
+| [Just Add Water!](https://timosachsenberg.github.io/click-o-mat/?game=english&from=lernspiele) | 5 | Englisch | Point-and-Click-Abenteuer in einfachem Englisch (Gymnasium, 1. Lernjahr), fünf Kapitel, mit deutscher Übersetzung auf Knopfdruck. Kit und ein winziger Elefant, der kein Wasser mehr abbekommen darf. Liegt im Repo [click-o-mat](https://github.com/timosachsenberg/click-o-mat). |
 
 ## Aufbau
 
@@ -21,7 +21,7 @@ spiele/<name>/vorschau.png Vorschaubild für die Auswahlseite (16:9)
 fonts/                     selbst gehostete Schriften (SIL OFL 1.1)
 ```
 
-Jedes Spiel ist eine einzelne HTML-Datei mit eingebettetem CSS und JavaScript. Ausnahme: „Just Add Water!“ liegt in einem eigenen Repo mit eigener Seite, hier ist nur sein Vorschaubild (`vorschau.jpg`). Die Seiten laden nichts von fremden Servern; die Schriften liegen im Repo, damit keine Daten an Dritte gehen.
+Jedes Spiel ist eine einzelne HTML-Datei mit eingebettetem CSS und JavaScript. Ausnahme: „Just Add Water!“ liegt in einem eigenen Repo mit eigener Seite, hier ist nur sein Vorschaubild (`vorschau.jpg`). Der Zusatz `from=lernspiele` im Link sorgt dafür, dass „All Games“ im Spiel auf diese Seite zurückführt. Die Seiten laden nichts von fremden Servern; die Schriften liegen im Repo, damit keine Daten an Dritte gehen.
 
 Datenschutz in der Vokabel-Jagd:
 
